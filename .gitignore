@@ -1,0 +1,30 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+env/
+backend/venv/
+backend/.venv/
+backend/env/
+
+# Node.js / Frontend
+node_modules/
+dist/
+build/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.npm
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
